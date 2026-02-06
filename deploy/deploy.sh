@@ -23,7 +23,7 @@ set -e
 # ---- 配置 / Configuration ----
 SERVER_IP="8.219.100.167"
 SERVER_USER="root"
-SSH_PORT=22
+SSH_PORT=2222
 REMOTE_DIR="/opt/ai-town"
 WEB_ROOT="/var/www/html"
 PROJECT_DIR="$(cd "$(dirname "$0")/.." && pwd)"
